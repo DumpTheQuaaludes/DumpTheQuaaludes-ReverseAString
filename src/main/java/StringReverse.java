@@ -12,7 +12,15 @@ public class StringReverse {
      * @param str a String.
      * @return the reverse of str.
      */
-    public String reverse(String str){
-        return null;
+    public String reverse(String str)
+    {
+        StringBuilder reverse_string = new StringBuilder(str.length());
+
+        for(int i = str.length() - 1; i >= 0; i--)
+        {
+            reverse_string.append(str.charAt(i));
+        }
+
+        return reverse_string.toString();
     }
 }
